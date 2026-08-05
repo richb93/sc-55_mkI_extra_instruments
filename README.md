@@ -10,12 +10,10 @@ Existing sounds, map entries, drum maps, and executable code are retained.
 
 | File | Description |
 | --- | --- |
-| `patches/sc-55_v1.21.bdf` | BSDIFF patch for an original SC-55 v1.21 control ROM. Produces the modified v1.22 ROM. |
-| `patches/sc-55_v2.00.bdf` | BSDIFF patch for an original SC-55 v2.00 control ROM. Produces the modified v2.01 ROM. |
-| `SC55_Extra_Sounds_AB_Demo.mid` | A 2:46 demonstration of all 33 additions. Each original bank-0 capital tone is followed by its new variation using the same C–E–G–C phrase. |
+| `sc-55_v1.21.bdf` | BSDIFF patch for an original SC-55 v1.21 control ROM. Produces the modified v1.22 ROM. |
+| `sc-55_v2.00.bdf` | BSDIFF patch for an original SC-55 v2.00 control ROM. Produces the modified v2.01 ROM. |
+| `SC55_Extra_Sounds_AB_Demo.mid` | A demonstration of all 33 additions. Each original bank-0 capital tone is followed by its new variation using the same C–E–G–C phrase. |
 | `SC55_Extra_Sounds_AB_Demo_Cue_Sheet.txt` | Timed index for the A/B MIDI demonstration. |
-
-The repository contains patches only. Original and modified ROM images are not distributed.
 
 ## Applying a patch
 
@@ -98,14 +96,8 @@ The bank number below is the **Bank Select MSB**. Program numbers are shown as 1
 
 ## Sound-source background
 
-The added definitions were taken from the SCC-1 v1.30 control ROM, where this expanded group first appeared. The SCC-1 was selected because its Roland sound architecture and control data are sufficiently close to the original SC-55 to provide a practical, verifiable source. The SC-55mkII subsequently used the same expanded logical sound map.
+The added definitions were taken from the SCC-1 v1.30 control ROM, where this expanded group first appeared. The SCC-1 was selected because it is based on the same architecture as the original SC-55, and the control data is sufficiently close to the original SC-55 to insert into the SC-55 control ROL. The SC-55mkII subsequently used the same expanded logical sound map.
 
-Although these instruments use closely related Roland PCM-synthesis hardware, their PCM ROM sets and sample layouts are not identical. An SC-55 mkI will therefore not necessarily sound identical to an SCC-1 or SC-55mkII when playing the added selections.
-
-## Technical notes
-
-The SCC-1 and SC-55 mkI use closely related sound-generation hardware, but they do not contain identical PCM ROM images. Their three PCM ROMs have different Roland part numbers and different contents. The sample-directory record format is the same: bytes 1–3 contain a 24-bit PCM start address, while the remaining fields describe playback boundaries, looping, and tuning.
-
-A comparison of 878 corresponding SCC-1 and SC-55 sample records found identical bytes 4–15 in every pair, but 704 pairs use different PCM start addresses. All of those address differences are aligned to the 32-sample FCE-DPCM compression block size. The addresses therefore reflect different placement or selection of sample material in the two PCM ROM sets; they are not interchangeable encodings of an identical ROM layout. Copying SCC-1 records verbatim consequently selects unrelated data and produces noisy playback on an SC-55.
+The SCC-1 uses updated waveroms which added 8 new PCM samples, which were used by E.Piano 1v and 60's E.Piano. As such, these instruments use their nearest approximations that are available in the SC-55 waveroms.
 
 This patch imports the SCC-1 tone programming and map entries, then adapts them to the SC-55 PCM set. Native SC-55 sample-directory records are reused where suitable counterparts exist. The eight additional electric-piano slices have no exact decoded match anywhere in the SC-55 PCM ROMs, so existing SC-55 substitutes are used instead. Those substitutions were selected systematically from compatible neighbouring records and verified in playback. They are useful musical approximations, not verbatim copies of the samples found in the SCC-1 wave ROMs.
