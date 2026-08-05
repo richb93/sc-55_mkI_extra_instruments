@@ -1,0 +1,74 @@
+SC-55 mkI extra sounds A/B demo
+===============================
+
+Each pair plays the stock bank-0 capital tone, followed by the
+newly added variation using the identical C-E-G-C phrase.
+
+Time     No.  Test      Bank  Program  Sound
+-------  ---  --------  ----  -------  ----------------
+00:01.0  01   Original  00    039      Synth Bass 1
+00:03.5  01   Added     01    039      SynthBass101
+00:06.0  02   Original  00    058      Trombone
+00:08.5  02   Added     01    058      Trombone 2
+00:11.0  03   Original  00    061      French Horn
+00:13.5  03   Added     01    061      Fr.Horn 2
+00:16.0  04   Original  00    081      Square Wave
+00:18.5  04   Added     01    081      Square
+00:21.0  05   Original  00    082      Saw Wave
+00:23.5  05   Added     01    082      Saw
+00:26.0  06   Original  00    099      Crystal
+00:28.5  06   Added     01    099      Syn Mallet
+00:31.0  07   Original  00    103      Echo Drops
+00:33.5  07   Added     01    103      Echo Bell
+00:36.0  08   Original  00    105      Sitar
+00:38.5  08   Added     01    105      Sitar 2
+00:41.0  09   Original  00    103      Echo Drops
+00:43.5  09   Added     02    103      Echo Pan
+00:46.0  10   Original  00    124      Bird
+00:48.5  10   Added     03    124      Bird 2
+00:51.0  11   Original  00    001      Piano 1
+00:53.5  11   Added     08    001      Piano 1w
+00:56.0  12   Original  00    002      Piano 2
+00:58.5  12   Added     08    002      Piano 2w
+01:01.0  13   Original  00    003      Piano 3
+01:03.5  13   Added     08    003      Piano 3w
+01:06.0  14   Original  00    004      Honky-tonk
+01:08.5  14   Added     08    004      Honky-tonk w
+01:11.0  15   Original  00    012      Vibraphone
+01:13.5  15   Added     08    012      Vib.w
+01:16.0  16   Original  00    013      Marimba
+01:18.5  16   Added     08    013      Marimba w
+01:21.0  17   Original  00    041      Violin
+01:23.5  17   Added     08    041      Slow Violin
+01:26.0  18   Original  00    082      Saw Wave
+01:28.5  18   Added     08    082      Doctor Solo
+01:31.0  19   Original  00    015      Tubular-bell
+01:33.5  19   Added     09    015      Carillon
+01:36.0  20   Original  00    119      Synth Drum
+01:38.5  20   Added     09    119      Elec Perc 1
+01:41.0  21   Original  00    001      Piano 1
+01:43.5  21   Added     16    001      Piano 1d
+01:46.0  22   Original  00    005      E.Piano 1
+01:48.5  22   Added     16    005      E.Piano 1v
+01:51.0  23   Original  00    006      E.Piano 2
+01:53.5  23   Added     16    006      E.Piano 2v
+01:56.0  24   Original  00    007      Harpsichord
+01:58.5  24   Added     16    007      Harpsi.w
+02:01.0  25   Original  00    017      Organ 1
+02:03.5  25   Added     16    017      60's Organ1
+02:06.0  26   Original  00    020      Church Org.1
+02:08.5  26   Added     16    020      Church Org.3
+02:11.0  27   Original  00    025      Nylon-str.Gt
+02:13.5  27   Added     16    025      Nylon Gt.o
+02:16.0  28   Original  00    029      Muted Gt.
+02:18.5  28   Added     16    029      Funk Gt.2
+02:21.0  29   Original  00    040      Synth Bass 2
+02:23.5  29   Added     16    040      Rubber Bass
+02:26.0  30   Original  00    063      Synth Brass1
+02:28.5  30   Added     16    063      AnalogBrass1
+02:31.0  31   Original  00    064      Synth Brass2
+02:33.5  31   Added     16    064      AnalogBrass2
+02:36.0  32   Original  00    005      E.Piano 1
+02:38.5  32   Added     24    005      60's E.Piano
+02:41.0  33   Original  00    007      Harpsichord
+02:43.5  33   Added     24    007      Harpsi.o
